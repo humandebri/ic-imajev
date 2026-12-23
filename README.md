@@ -12,7 +12,6 @@ This is an experimental implementation. Standard Cargo and source-built optimize
 
 | Resource | Address |
 | --- | --- |
-| Web playground | [imajev.kinic.xyz](https://imajev.kinic.xyz) |
 | Inference canister | `xis3j-paaaa-aaaai-axumq-cai` |
 | Canister details | [Internet Computer Dashboard](https://dashboard.internetcomputer.org/canister/xis3j-paaaa-aaaai-axumq-cai) |
 | IC API gateway | `https://icp-api.io` |
